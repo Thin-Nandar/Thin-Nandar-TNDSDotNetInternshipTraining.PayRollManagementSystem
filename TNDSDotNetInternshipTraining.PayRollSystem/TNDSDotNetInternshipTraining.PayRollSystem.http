@@ -1,0 +1,6 @@
+@TNDSDotNetInternshipTraining.PayRollSystem_HostAddress = http://localhost:5291
+
+GET {{TNDSDotNetInternshipTraining.PayRollSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
