@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TNDSDotNetInternshipTraining.PayRollSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ab89c46bdafcd234773dc9db88cb3dfcc165cb74")]
 [assembly: System.Reflection.AssemblyProductAttribute("TNDSDotNetInternshipTraining.PayRollSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TNDSDotNetInternshipTraining.PayRollSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
